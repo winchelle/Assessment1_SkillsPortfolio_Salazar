@@ -1,0 +1,40 @@
+John Curry
+1345
+8, 15, 7
+45
+Sam Sturtivant
+2345
+4, 15, 14
+77
+Lee Scott
+9876
+17, 11, 16
+99
+Matt Thompson
+3724
+19, 11, 15
+81
+Ron Herrema
+1212
+14, 17, 18
+66
+Jake Hobbs
+8439
+10, 11, 10
+43
+Jo Hyde
+2344
+6, 15, 10
+55
+Gareth Southgate
+9384
+5, 6, 8
+33
+Alan Shearer
+8327
+20, 20, 20
+100
+Les Ferdinand
+2983
+15, 17, 18
+92
